@@ -3,20 +3,20 @@
 class Tmjlite < Formula
   desc "Embedded SQL database with git-style branches of data (CLI)"
   homepage "https://tmjlite.com.br"
-  version "0.6.3"
+  version "0.7.0"
   # Binário proprietário da TMJ Sistemas (uso e redistribuição sem modificação).
   license :cannot_represent
 
   on_macos do
-    url "https://github.com/TMJacometti/tmjlite/releases/download/v0.6.3/tmjlite-cli-macos-arm64-0.6.3.tar.gz"
-    sha256 "6f34a2b925950ed53c59e239b5be7d7d428e1f9800ff9330abcb8348782863f5"
+    url "https://github.com/TMJacometti/tmjlite/releases/download/v0.7.0/tmjlite-cli-macos-arm64-0.7.0.tar.gz"
+    sha256 "2b1e2bdfaa6fb05702a75cd300ae6b784b50b329b2dfb82d322366fe36349b50"
 
     depends_on arch: :arm64
   end
 
   on_linux do
-    url "https://github.com/TMJacometti/tmjlite/releases/download/v0.6.3/tmjlite-cli-linux-x64-0.6.3.tar.gz"
-    sha256 "ce93e03a2446097a768a83d172c4113f5d579958200402ec7549ec3aadc90953"
+    url "https://github.com/TMJacometti/tmjlite/releases/download/v0.7.0/tmjlite-cli-linux-x64-0.7.0.tar.gz"
+    sha256 "01ea34f1ecf9ef2433feda0ef8e860826a5a21168b0199e491a649e81ab2b0e6"
 
     depends_on arch: :x86_64
   end
